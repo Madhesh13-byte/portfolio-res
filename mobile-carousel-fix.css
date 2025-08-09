@@ -1,0 +1,16 @@
+/* Remove all hover effects, show only tech stack */
+.project-overlay {
+  opacity: 1 !important;
+  background: transparent !important;
+  pointer-events: none !important;
+}
+
+.project-card:hover .project-overlay {
+  opacity: 1 !important;
+}
+
+/* Purple tech stack tags */
+.tech-tag {
+  background: #4B0082 !important;
+  color: white !important;
+}
